@@ -32,6 +32,7 @@ something is done.
 | 🧠 | **Trimurti-LM** | 4.2M multilingual GPT trained from scratch on a 4GB GTX 1650 |
 | 📉 | **Laya** | Inference benchmark on the same card · 15–22x slower than published T4 figures |
 
+For more: [Projects](https://predictivemanish.github.io/projects/)
 ### 💼 Experience
 
 **AI Engineer (Contract) · DALM Labs** — Oct 2026 to present
