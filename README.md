@@ -11,26 +11,25 @@ something is done.
 
 ### 🔬 What I'm building
 
-- **[pqc-bench](https://github.com/predictivemanish/pqc-bench)** — 57-task benchmark
+- ""[nayan](https://github.com/predictivemanish/nayan)** - A platform to understand the mathematical and in between processes of LLM inference, understanding it's basic operations in a visual manner. 
+- **[pqc-bench](https://github.com/predictivemanish/pqc-bench)** - 57-task benchmark
   for post-quantum cryptography, 74 sourced references. A null model must score
   0.000 and every deliberately broken submission must score 0.000, or the build
   fails. I built the check that could prove my own benchmark wrong.
-- **[mesh](https://github.com/PredictiveManish/mesh)** — capacity planner for
+- **[mesh](https://github.com/PredictiveManish/mesh)** - capacity planner for
   heterogeneous GPU fleets. On 100 consumer GPUs, only 8 can actually hold a 7B
   model, because summed pooled VRAM is a lie.
-- **[SafeRun](https://github.com/PredictiveManish/SafeRun-AI)** — Docker sandbox
-  for untrusted AI-generated code, shipped as an MCP server.
 
 ### 🚀 Featured
 
-| | Project | What it does |
-|---|---|---|
-| 🔬 | **pqc-bench** | 57-task PQC benchmark with gold / null / buggy integrity gates |
-| 🧮 | **mesh** | GPU fleet capacity planner · DiLoCo · int8 pseudo-gradients |
-| 🛡️ | **SafeRun AI** | Docker sandbox + AST scanner + policy engine · MCP server · `pip install saferun-ai` |
-| 🗣️ | **Bharat Benefits** | Voice-first RAG for Indian welfare schemes · merged into Moss |
-| 🧠 | **Trimurti-LM** | 4.2M multilingual GPT trained from scratch on a 4GB GTX 1650 |
-| 📉 | **Laya** | Inference benchmark on the same card · 15–22x slower than published T4 figures |
+| Project | What it does |
+|---|---|
+| **nayan(building)** | Visualizing and noticing LLM inference |
+| **pqc-bench** | 57-task PQC benchmark with gold / null / buggy integrity gates |
+| **mesh** | GPU fleet capacity planner · DiLoCo · int8 pseudo-gradients |
+| **SafeRun AI** | Docker sandbox + AST scanner + policy engine · MCP server · `pip install saferun-ai` |
+| **Bharat Benefits** | Voice-first RAG for Indian welfare schemes · merged into Moss |
+| **Laya** | Inference benchmark on the same card · 15–22x slower than published T4 figures |
 
 For more: [Projects](https://predictivemanish.github.io/projects/)
 ### 💼 Experience
