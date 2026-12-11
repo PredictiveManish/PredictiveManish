@@ -3,7 +3,7 @@
 
 **Applied AI Engineer | LLM Inference, Internals & Evaluation**
 
-Final-year CS student at IKGPTU, Punjab (2027). Currently an AI Engineer on contract at DALM Labs.
+Final-year CS student at IKGPTU, Punjab (2027). Previously worked as an AI Engineer on contract at DALM Labs.
 
 I build tools to inspect how language models behave, understand their inference systems, and evaluate whether they work as intended.
 
