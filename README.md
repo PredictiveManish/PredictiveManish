@@ -12,8 +12,9 @@ I build tools to inspect how language models behave, understand their inference 
 ### 🔬 What I'm building
 
 - **[Nayan](https://github.com/predictivemanish/nayan)**: Inspect LLM internals, inference traces, token decisions, attention and memory across local and cloud models.
-- **[Mesh](https://github.com/PredictiveManish/mesh)**: Capacity planning for heterogeneous GPU fleets, exploring distributed compute and model execution across machines.
+- **[Saferun](https://github.com/Saferun-ai)**: A static AST security auditor, isolated Python execution sandbox, and dual-transport MCP server that lets AI agents and developers safely inspect and run untrusted code.
 - **[PQC-Bench](https://github.com/predictivemanish/pqc-bench)**: 57-task LLM evaluation benchmark for post-quantum cryptography, backed by 74 sourced references. Includes null-model and deliberately broken-submission integrity gates.
+- **[Mesh](https://github.com/PredictiveManish/mesh)**: Capacity planning for heterogeneous GPU fleets, exploring distributed compute and model execution across machines.
 
 ### 💼 Experience
 
